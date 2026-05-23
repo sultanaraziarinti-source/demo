@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App palette -->
+    <color name="brand_primary">#FF6A11CB</color>
+    <color name="brand_primary_dark">#FF4A0E91</color>
+    <color name="brand_accent">#FF2575FC</color>
+    <color name="brand_pink">#FFFF4081</color>
+    <color name="brand_orange">#FFFF7043</color>
+    <color name="brand_yellow">#FFFFC107</color>
+    <color name="brand_green">#FF26C281</color>
+    <color name="brand_cyan">#FF26C6DA</color>
+    <color name="brand_indigo">#FF5C6BC0</color>
+
+    <color name="bg_card">#FFFFFFFF</color>
+    <color name="bg_screen">#FFF6F5FB</color>
+    <color name="text_primary">#FF1B1340</color>
+    <color name="text_secondary">#FF6B6587</color>
+    <color name="text_muted">#FF9591AC</color>
+
+    <color name="unit_color_1">#FFFF6B6B</color>
+    <color name="unit_color_2">#FFFFA94D</color>
+    <color name="unit_color_3">#FFFFD43B</color>
+    <color name="unit_color_4">#FF51CF66</color>
+    <color name="unit_color_5">#FF22B8CF</color>
+    <color name="unit_color_6">#FF4DABF7</color>
+    <color name="unit_color_7">#FF9775FA</color>
+    <color name="unit_color_8">#FFE599FF</color>
+    <color name="unit_color_9">#FFF783AC</color>
+
+    <color name="nav_purple">#FF4A148C</color>
+
+    <color name="calendar_today">#FFFFE082</color>
+    <color name="calendar_marked">#FF6A11CB</color>
+    <color name="calendar_other_month">#FFCCC6DE</color>
+</resources>
